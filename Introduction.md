@@ -1,6 +1,6 @@
 <h1> Welcome 😀 </h1>
 <br>
-<img width="900" height="500" src="https://user-images.githubusercontent.com/44494200/85258819-0aacff00-b4a3-11ea-8620-19399f209a52.png"> <br>
+<img width="850" height="400" src="https://user-images.githubusercontent.com/44494200/85258819-0aacff00-b4a3-11ea-8620-19399f209a52.png"> <br>
 
 <br>
 
