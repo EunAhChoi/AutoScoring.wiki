@@ -1,7 +1,7 @@
 <h1>Home</a></h1>
 <h2><a href="./Introduction">Introduction</a></h2>
 <ul>
-<li> <h4> What is AutoScoring </h4> </li>
+<li> <h4> <a href="./Introduction#-auto-scoring"> What is AutoScoring </a> </h4> </li>
 <li> <h4> Member </h4> </li>
 </ul>
 
