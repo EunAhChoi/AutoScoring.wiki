@@ -26,7 +26,7 @@
 <br>
 
 > Upload a photo of the local Empty sheet <br>
-> If there is no empty sheet, you can download it from the top of the homepage<br>
+> If there is no empty sheet, you can download it from the <a href="./Manual/_edit#--sample-sheet-"> top of the homepage </a><br>
 
 <img width="320" height="300" src=" https://user-images.githubusercontent.com/44494200/70860506-d2fa5300-1f65-11ea-8521-684cc845c945.png">
 
@@ -70,5 +70,24 @@
 <img width="400" height="100" src="https://user-images.githubusercontent.com/44494200/70860533-308e9f80-1f66-11ea-82a0-a51ab2fc66fb.png">
 
 <br>
+
+
+
+
+
+<br><br>
+***
+<br><br>
+<h2> 🤍 Sample Sheet </h2>
+
+> There is a sample test sheet at the top of the homepage <br>
+> Only tests of a similar type are applicable <br>
+
+<br>
+
+
+
+<img width="500" alt="KakaoTalk_20200622_171624672" src="https://user-images.githubusercontent.com/44494200/85265492-4ea50180-b4ad-11ea-8c27-9e738ca38e12.png">
+<img width="400" alt="KakaoTalk_20200622_171620198" src="https://user-images.githubusercontent.com/44494200/85265500-51075b80-b4ad-11ea-8ebb-222c69086c98.png">
 
 
