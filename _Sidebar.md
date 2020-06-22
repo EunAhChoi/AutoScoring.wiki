@@ -22,6 +22,7 @@
 
 ***
 <h1>How to use API</h1>
-<b> <a href="#"> How to use</a> </b>
+
+> <h3> <a href="./HowToUse">How to use API</a></h3>
 
 
