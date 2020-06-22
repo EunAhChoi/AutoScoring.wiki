@@ -26,7 +26,7 @@
 <br>
 
 > Upload a photo of the local Empty sheet <br>
-> If there is no empty sheet, you can download it from the <a href="./Manual/_edit#--sample-sheet-"> top of the homepage </a><br>
+> If there is no empty sheet, you can download it from the <a href=./"Manual#--sample-sheet-"> top of the homepage </a><br>
 
 <img width="320" height="300" src=" https://user-images.githubusercontent.com/44494200/70860506-d2fa5300-1f65-11ea-8521-684cc845c945.png">
 
