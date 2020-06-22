@@ -16,6 +16,7 @@
 
 ***
 <h1>Content</a></h1>
+<h2><a href="./Manual">Manual</a></h2>
 
 ***
 <h1>How to use API</h1>
