@@ -11,3 +11,8 @@
 ***
 
 ## 💙 Applications
+- Simple English word test
+- Simple Math test (ex. home school materials)
+- Simple is the best
+
+<h4> ⭐ Can apply various type of test sheets </h4>
