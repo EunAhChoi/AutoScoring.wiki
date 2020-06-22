@@ -87,7 +87,7 @@
 
 
 
-<img width="500" alt="KakaoTalk_20200622_171624672" src="https://user-images.githubusercontent.com/44494200/85265492-4ea50180-b4ad-11ea-8c27-9e738ca38e12.png">
+<img width="400" alt="KakaoTalk_20200622_171624672" src="https://user-images.githubusercontent.com/44494200/85265492-4ea50180-b4ad-11ea-8c27-9e738ca38e12.png"><br>
 <img width="400" alt="KakaoTalk_20200622_171620198" src="https://user-images.githubusercontent.com/44494200/85265500-51075b80-b4ad-11ea-8ebb-222c69086c98.png">
 
 
